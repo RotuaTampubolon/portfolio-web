@@ -2,7 +2,7 @@ export const personal = {
   name: "Rotua Immanuela Tampubolon",
   role: "Information Systems Student",
   university: "Institut Teknologi Del, Sitoluama",
-  gpa: "3.48 / 4.00",
+  gpa: "3.38 / 4.00",
   location: "Medan, North Sumatra, Indonesia",
   email: "rotuaimmanuela@gmail.com",
   github: "https://github.com/RotuaTampubolon",
@@ -18,6 +18,6 @@ export const personal = {
   stats: [
     { value: "10+", label: "Projects" },
     { value: "5+", label: "Tech Stacks" },
-    { value: "2026", label: "Graduation" },
+    { value: "2028", label: "Graduation" },
   ],
 };
