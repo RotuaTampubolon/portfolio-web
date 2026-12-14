@@ -1,9 +1,8 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { personal } from "@/data/personal"
 import { useActiveSection } from "@/hooks/useActiveSection"
-import { Download, Menu, X } from "lucide-react"
+import { Menu, X } from "lucide-react"
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -70,16 +69,6 @@ export default function Navbar() {
           ))}
         </div>
 
-        {/* Desktop Download CV */}
-        <a
-          href={personal.cvPath}
-          download
-          className="hidden items-center gap-2 rounded-lg border border-border bg-background px-4 py-2 text-sm text-foreground transition-all duration-150 hover:border-border-strong hover:bg-muted md:flex"
-        >
-          <Download className="h-4 w-4 text-accent" />
-          Download CV
-        </a>
-
         {/* Mobile Hamburger */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
@@ -108,15 +97,6 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href={personal.cvPath}
-              download
-              onClick={handleNavClick}
-              className="mt-2 flex items-center justify-center gap-2 rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground transition-all duration-150 hover:border-border-strong"
-            >
-              <Download className="h-4 w-4 text-accent" />
-              Download CV
-            </a>
           </div>
         </div>
       )}

@@ -7,7 +7,6 @@ export const personal = {
   email: "rotuaimmanuela@gmail.com",
   github: "https://github.com/RotuaTampubolon",
   linkedin: "https://linkedin.com/in/rotua-immanuela",
-  cvPath: "/cv/Rotua-Immanuela-CV.pdf",
   avatarPath: "/profile.png",
 
   bio: [
