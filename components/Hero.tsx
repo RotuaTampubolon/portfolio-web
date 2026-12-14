@@ -1,7 +1,7 @@
 "use client"
 
 import { personal } from "@/data/personal"
-import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 
 export default function Hero() {
   return (
@@ -42,7 +42,7 @@ export default function Hero() {
               className="animate-fade-up mt-6 max-w-[480px] text-base leading-relaxed text-text-secondary"
               style={{ animationDelay: "240ms" }}
             >
-              4th semester student at Institut Teknologi Del with hands-on experience in
+              5th semester student at Institut Teknologi Del with hands-on experience in
               software development, system analysis, database design, and quality assurance.
               I build structured, real-world systems with a focus on clean architecture and
               professional deliverables.
@@ -59,14 +59,6 @@ export default function Hero() {
               >
                 View My Projects
                 <ArrowDown className="h-4 w-4" />
-              </a>
-              <a
-                href={personal.cvPath}
-                download
-                className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-2.5 text-sm font-medium text-foreground transition-all duration-150 hover:border-border-strong hover:bg-muted"
-              >
-                <Download className="h-4 w-4 text-accent" />
-                Download CV
               </a>
             </div>
 

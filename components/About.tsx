@@ -2,7 +2,6 @@
 
 import { personal } from "@/data/personal"
 import { useScrollAnimation } from "@/hooks/useScrollAnimation"
-import { Download } from "lucide-react"
 
 export default function About() {
   const ref = useScrollAnimation()
@@ -40,21 +39,6 @@ export default function About() {
                 ))}
               </div>
 
-              <hr className="my-5 border-border" />
-
-              {/* Download CV link */}
-              <div className="text-sm text-text-secondary">
-                {"Prefer a resume?"}
-                <a
-                  href={personal.cvPath}
-                  download
-                  className="group ml-1 inline-flex items-center gap-1 text-sm font-medium text-foreground transition-colors hover:text-accent"
-                  title="Updated May 2026"
-                >
-                  <Download className="h-3.5 w-3.5" />
-                  Download CV
-                </a>
-              </div>
             </div>
           </div>
 
